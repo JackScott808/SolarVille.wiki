@@ -16,6 +16,12 @@ graph TD
     C --> G[Battery State Management]
     D --> H[Peer-to-Peer Trading]
     A --> I[Server Communication]
+
+
+
+
+
+
 ```
 
 ### Key Files
