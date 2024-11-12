@@ -26,7 +26,7 @@ graph TD
 
 ### Key Files
 - `main.py`: Primary simulation controller
-- `dataAnalysis.py`: Data processing and visualization
+- `dataAnalysis.py`: Data processing and visualisation
 - `batteryControl.py`: Battery state management
 - `trading.py`: Energy trading logic
 - `server.py`: Network communication
@@ -54,7 +54,7 @@ pip install -r requirements-pi.txt
 
 ### 1. Data Analysis System
 - Loads and preprocesses energy consumption data
-- Implements real-time data visualization
+- Implements real-time data visualisation
 - Supports multiple timescales (daily, weekly, monthly, yearly)
 - Handles data chunking for large datasets
 
@@ -78,7 +78,7 @@ df = simulate_generation(df, mean=0.5, std=0.2)
 
 ### 4. Network Communication
 - Flask-based server implementation
-- Peer synchronization
+- Peer synchronisation
 - Real-time data updates
 - Error handling and recovery
 
@@ -99,11 +99,11 @@ python main.py --file_path <path_to_csv> --household <household_id> \
 
 ## Data Flow
 
-### 1. Initialization
+### 1. Initialisation
 1. Load configuration
-2. Initialize network connections
+2. Initialise network connections
 3. Load historical data
-4. Set up visualization
+4. Set up visualisation
 
 ### 2. Simulation Loop
 1. Process current timestamp
@@ -140,7 +140,7 @@ python main.py --file_path <path_to_csv> --household <household_id> \
 ## Future Improvements
 1. Weather simulation integration
 2. Enhanced trading algorithms
-3. Advanced visualization features
+3. Advanced visualisation features
 4. Real hardware integration
 
 ## Related Pages
