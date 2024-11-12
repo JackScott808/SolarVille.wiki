@@ -46,9 +46,9 @@ pip install -r requirements-pi.txt
 ```
 
 ### Configuration
-1. Set up network configuration in `config.py`
-2. Configure IPs for peer-to-peer communication
-3. Adjust simulation parameters as needed
+1. Connect all of the Raspberry Pi's to the same network
+2. Set up network configuration in `config.py` by setting the `PI_X_IP` variables to each Pi's IP address. E.g. `PI_1_IP = 10.123.45.67`
+4. Adjust simulation parameters as needed E.g. adjust `SOLAR_SCALE_FACTOR` as appropriate to your lighting conditions
 
 ## Core Features
 
@@ -59,7 +59,7 @@ pip install -r requirements-pi.txt
 - Handles data chunking for large datasets
 
 ```python
-# Example usage
+# Example code
 df = load_data(file_path, household, start_date, timescale)
 df = simulate_generation(df, mean=0.5, std=0.2)
 ```
@@ -81,6 +81,8 @@ df = simulate_generation(df, mean=0.5, std=0.2)
 - Peer synchronisation
 - Real-time data updates
 - Error handling and recovery
+
+The technical page can be found here: [v0.1 Technical Specification](./v0.1-Technical-Specification)
 
 ## Usage
 
@@ -135,13 +137,12 @@ python main.py --file_path <path_to_csv> --household <household_id> \
 1. Simulated generation only
 2. Fixed battery parameters
 3. Basic pricing model
-4. Limited weather influence
 
 ## Future Improvements
 1. Weather simulation integration
 2. Enhanced trading algorithms
 3. Advanced visualisation features
-4. Real hardware integration
+4. Battery State of Charge integration
 
 ## Related Pages
 - [Hardware Setup](./Hardware-Setup)
