@@ -14,7 +14,7 @@ SolarVille's development is organized across several specialized branches, each 
   - Real-time plotting
 - **Use Case**: Production/demo environment
 - **Dependencies**: See `requirements.txt`
-- [View Branch Documentation](./Development Branches/Branch-v0.1)
+- [View Branch Documentation](/Branch-v0.1)
 
 ### realTime
 - **Purpose**: Hardware-integrated version
