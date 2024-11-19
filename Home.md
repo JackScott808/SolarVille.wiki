@@ -5,8 +5,8 @@ SolarVille is a table-top smart grid demonstration platform that showcases diffe
 ## Quick Navigation
 
 - [System Architecture](System-Architecture)
-- [Hardware Setup](Hardware-Setup)
-- [Software Implementation](Software-Implementation)
+- [Hardware Setup](Setup-Hardware)
+- [Software Setup](Setup-Software)
 - [Development Branches](Development-Branches)
 - [User Guide](User-Guide)
 - [API Documentation](API-Documentation)
