@@ -13,7 +13,7 @@
     * [consumerJack][consumer-jack]
     * [prosumerJack][prosumer-jack]
   * [Procedural Implementation][procedural]
-    * [consumer][consumer]
+    * [Consumer][consumer]
     * [Prosumer][prosumer]
 
 ### Documentation

@@ -82,7 +82,7 @@ df = simulate_generation(df, mean=0.5, std=0.2)
 - Real-time data updates
 - Error handling and recovery
 
-The technical page can be found here: [v0.1 Technical Specification](./v0.1-Technical-Specification)
+The technical page can be found here: [v0.1 Technical Specification](v0.1-Technical-Specification)
 
 ## Usage
 
@@ -145,7 +145,7 @@ python main.py --file_path <path_to_csv> --household <household_id> \
 4. Battery State of Charge integration
 
 ## Related Pages
-- [Hardware Setup](./Hardware-Setup)
-- [Software Implementation](./Software-Implementation)
-- [API Documentation](./API-Documentation)
-- [Development Branches](./Development-Branches)
+- [Hardware Setup](Setup-Hardware)
+- [Software Implementation](Software-Implementation)
+- [API Documentation](API-Documentation)
+- [Development Branches](Development-Branches)

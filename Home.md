@@ -3,13 +3,13 @@
 SolarVille is a table-top smart grid demonstration platform that showcases different energy scenarios using Raspberry Pi's, rechargeable batteries, and mini solar panels to simulate real-world energy consumption and production patterns.
 
 ## Quick Navigation
-- [System Architecture](./System-Architecture)
-- [Hardware Setup](./Hardware-Setup)
-- [Software Implementation](./Software-Implementation)
-- [Development Branches](./Development-Branches)
-- [User Guide](./User-Guide)
-- [API Documentation](./API-Documentation)
-- [Troubleshooting](./Troubleshooting)
+- [System Architecture](System-Architecture)
+- [Hardware Setup](Hardware-Setup)
+- [Software Implementation](Software-Implementation)
+- [Development Branches](Development-Branches)
+- [User Guide](User-Guide)
+- [API Documentation](API-Documentation)
+- [Troubleshooting](Troubleshooting)
 
 ## Project Overview
 SolarVille simulates a neighbourhood of energy prosumers and consumers, demonstrating:
@@ -49,10 +49,10 @@ SolarVille offers multiple implementation approaches:
 - Available in both OOP and procedural versions
 
 ## Getting Started
-1. Check the [Hardware Setup](./Hardware-Setup) guide for component requirements
-2. Follow the [Software Implementation](./Software-Implementation) guide for installation
-3. Select appropriate branch from [Development Branches](./Development-Branches)
-4. Read the [User Guide](./User-Guide) for operation instructions
+1. Check the [Hardware Setup](Hardware-Setup) guide for component requirements
+2. Follow the [Software Implementation](Software-Implementation) guide for installation
+3. Select appropriate branch from [Development Branches](Development-Branches)
+4. Read the [User Guide](User-Guide) for operation instructions
 
 ## Technical Requirements
 - Raspberry Pi 4
@@ -67,9 +67,9 @@ SolarVille offers multiple implementation approaches:
 - Next Planned Feature: Weather simulation integration
 
 ## Community and Support
-- [Contributing Guidelines](./Contributing)
-- [Issue Tracker](./Issues)
-- [Development Roadmap](./Roadmap)
+- [Contributing Guidelines](Contributing)
+- [Issue Tracker](Issues)
+- [Development Roadmap](Roadmap)
 
 ## License
 [Add license information here]

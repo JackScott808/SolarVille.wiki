@@ -195,6 +195,6 @@ plot_queue_size = 1000
 - Error handling
 
 ## Related Documentation
-- [API Documentation](./API-Documentation)
-- [Development Guide](./Development-Guide)
-- [Testing Guide](./Testing-Guide)
+- [API Documentation](API-Documentation)
+- [Development Guide](Development-Guide)
+- [Testing Guide](Testing-Guide)

@@ -14,7 +14,7 @@ SolarVille's development is organized across several specialized branches, each 
   - Real-time plotting
 - **Use Case**: Production/demo environment
 - **Dependencies**: See `requirements.txt`
-- [View Branch Documentation](./Branch-v0.1)
+- [View Branch Documentation](Branch-v0.1)
 
 ### realTime
 - **Purpose**: Hardware-integrated version
@@ -27,7 +27,7 @@ SolarVille's development is organized across several specialized branches, each 
   - Solar panels
   - Current monitors
   - LCD displays
-- [View Branch Documentation](./Branch-realTime)
+- [View Branch Documentation](Branch-realTime)
 
 ## Specialized Implementations
 
@@ -42,7 +42,7 @@ These branches implement the system using object-oriented programming principles
   - LCD display integration
 - **Hardware Requirements**:
   - LCD display only
-- [View Branch Documentation](./Branch-consumerJack)
+- [View Branch Documentation](Branch-consumerJack)
 
 #### prosumerJack
 - **Purpose**: Prosumer node simulation (Class-based)
@@ -57,7 +57,7 @@ These branches implement the system using object-oriented programming principles
   - Li-ion battery
   - Charge controller
   - LCD display
-- [View Branch Documentation](./Branch-prosumerJack)
+- [View Branch Documentation](Branch-prosumerJack)
 
 ### Procedural Implementations
 These branches maintain the same functionality but use a procedural programming approach:
@@ -66,13 +66,13 @@ These branches maintain the same functionality but use a procedural programming 
 - **Purpose**: Consumer node simulation (Procedural)
 - **Features**: Same as consumerJack without OOP
 - **Hardware**: LCD display only
-- [View Branch Documentation](./Branch-consumer)
+- [View Branch Documentation](Branch-consumer)
 
 #### Prosumer
 - **Purpose**: Prosumer node simulation (Procedural)
 - **Features**: Same as prosumerJack without OOP
 - **Hardware**: Full hardware setup
-- [View Branch Documentation](./Branch-Prosumer)
+- [View Branch Documentation](Branch-Prosumer)
 
 ## Branch Selection Guide
 
@@ -103,6 +103,6 @@ Planned branch additions:
 - Improved visualization features
 
 ## Related Pages
-- [System Architecture](./System-Architecture)
-- [Hardware Setup](./Hardware-Setup)
-- [Software Implementation](./Software-Implementation)
+- [System Architecture](System-Architecture)
+- [Hardware Setup](Hardware-Setup)
+- [Software Implementation](Software-Implementation)
