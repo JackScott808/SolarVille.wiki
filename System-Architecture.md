@@ -65,8 +65,8 @@ graph TD
 ### Network Architecture
 
 - Flask-based server on each node
-- RESTful API endpoints
-- Real-time data synchronization
+- API endpoints
+- Real-time data synchronisation
 - Peer-to-peer trading communication
 
 ### Data Flow
