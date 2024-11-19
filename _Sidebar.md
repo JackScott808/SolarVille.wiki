@@ -1,10 +1,9 @@
-# _Sidebar.md
-
-### SolarVille Wiki
+# Sidebar
 
 * [Home][home]
 
-### Development
+## Development
+
 * [Development Branches][branches]
   * [v0.1 (Stable)][v0.1]
     * [Technical Details][v0.1-tech]
@@ -16,15 +15,18 @@
     * [Consumer][consumer]
     * [Prosumer][prosumer]
 
-### Documentation
+## Documentation
+
 * [System Architecture][arch]
 * [Technical Requirements][tech]
 
-### Setup Guides
+## Setup Guides
+
 * [Hardware Setup][hw-setup]
 * [Software Setup][sw-setup]
 
-### Guides
+## Guides
+
 * [User Guide][user-guide]
 * [Developer Guide][dev-guide]
 * [Troubleshooting][trouble]
